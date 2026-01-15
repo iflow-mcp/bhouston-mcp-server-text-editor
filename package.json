@@ -1,5 +1,5 @@
 {
-  "name": "mcp-server-text-editor",
+  "name": "@iflow-mcp/bhouston_mcp-server-text-editor",
   "description": "An open source implementation of the Claude built-in text editor tool",
   "version": "1.0.1",
   "type": "module",
